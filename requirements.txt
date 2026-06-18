@@ -1,0 +1,19 @@
+# TourismTrust AI — Dépendances principales
+opencv-python>=4.8.0
+numpy>=1.24.0
+mediapipe>=0.10.0
+
+# Reconnaissance vocale (package pip : openai-whisper → import whisper)
+openai-whisper>=20250625
+torch>=2.0.0
+
+# Capture audio microphone
+sounddevice>=0.4.6
+
+# Traduction automatique
+deep-translator>=1.11.4
+
+# Rendu des sous-titres (arabe + latin)
+Pillow>=10.0.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
